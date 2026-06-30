@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Экопривычки — заботимся о планете</title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=4hTdUBBb9na3Z2aU9SFY1NrnNWwJ5P48pDIRyeTGzaOsgPWPOnO4oLghJp4y6UXna1iuYA6m3ZnNySbx2EkwvFnk30xfKohVEDyoMoTdjxOwd-gq2qrEtA0aWhPHwsT0lQuyB45JFHmY_osFNrx355L6x5w8_Ub5kzgDFYjf_fFUf5P_WPaQTEpG6y2F4nLGqZ9LfyNrJWdthM5mlS58udZpgoRQtahIlnBJyY9RZyajZD9bWUn97cxzAp8PhIgJoUzJFtCjHniHH26aGd4wrDPth7qAu4W_Q8SXac4-DYUiUfZHIR5FaQ-o91B2p8edvGapxbwvSfwBEQf-KGEhCYqnEIEWbfAc7T7cPzKNvlNTaKNn9ty8c6VvoqAtylWl2K4TxkM35VGgD2mJxwIkCm0UPp9XdeaEA2b36VcLdnFKIJev5oFLnZPgPR8wJm1FVmg00E55B2VvjYrGPBTeMe66SxqXNAkoycTS3-C7MCZ5lqHwqHO3VEsqcj8ZEyN2qVB5QW1hHpxOnWCPZaxSdNEzOgRQ7mwnPaTnQKeEUPQv0rWkNl_0XftafdNw-duCuncZyZoyMYW8Q0hJqLrr1eJO2NZYg31g9STYtw9vsd4cgCkOyFbKY3QFoblDm7hH5tortNmdBpVbdPQLifKIo9NHDRsf1rYirUL-IZdgOPgFPQ0Q6RPL27THp0hYrZsRFnhw-HXHWQxD25cr3ns1WAQkJ_FmeOr36ApSUBTUAiV5HVsfLP34e71RnazK147A6mbdIrl7N4RpHkJIlFniNwGUO_-x3FzYjESC0gbC2s-Dz3UY9oyhXdnGd9i2WZ1eFW1pDt_8jytH2qD8Ly4ngvWJ7fqQG2Y5s5q4ovcvexBMY4hRJHCByG_s85fkMfsYd7sPDB3Hx7gwIZkwJ2PSLw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9zMTFucmcuc3RvcmFnZS55YW5kZXgubmV0L3JkaXNrLzY4NzZkMGNjOGE3MzI0ZmUyNDRkOTAzODZhZDkyMzVhYTUyYjM2MmVhNTI4NzNiYmFiZmFlZmI5NWI3MmVlNmYvNmE0M2I3NjEvc2QxTkwxLTZyMWZjRTdEdl9nTXhpRVVkOVlSQ2V1MDJpRFU0ekxtVE85TUI3MG5Xc3VZMUVhQnAtNFFQaThUTkVLS0hkNk9JSEVXS25NdFUxeGtrMlE9PT91aWQ9MTY5MzQ0ODIzOSZmaWxlbmFtZT1pbmRleHguaHRtbCZkaXNwb3NpdGlvbj1hdHRhY2htZW50Jmhhc2g9JmxpbWl0PTAmY29udGVudF90eXBlPXRleHQlMmZodG1sJm93bmVyX3VpZD0xNjkzNDQ4MjM5JmZzaXplPTE3MDc3JmhpZD1hZDc4M2Q4YmE0ZGFjZjUwNWQ0ZThkOTk2OGFhZGE2MSZtZWRpYV90eXBlPWRldmVsb3BtZW50JnRrbnY9djMmaXNfZGlyZWN0X3ppcF9leHBlcmltZW50PTEmZXRhZz1hNGNkMWIxYWQ4NTE1YTkwYWY0ZjEzMWEyNmRmYTdhNiZ0cz02NTU3N2M0ZTNkYTQwJnM9NzczOWU2ZDk0ZDBlMTQ0NzQyYzZjMzQwMDc5YTlhNzFmNDAxYWZlMjljYzUxYTE0ZjBlNDdkMjJjODllYjBmNCZwYj1VMkZzZEdWa1gxX0puVVZFRlhvdGNoR3JFRVdBQmM5WmRpQW9XNVp1anJZRTZqTUkyTVRJRC1GeDUxSVdLNVliVVBZdkhuUi04ZDJ2VEFYc2hSLUVQdzlSZ3Y5VlNmSFoyWEtJcE9mS0I3cw"/><style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, 'Segoe UI', 'Roboto', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #fefaf0;  /* тёплый природный фон */
+      color: #1e3a2f;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    /* цветовая палитра: зелёный, жёлтый, землистый */
+    :root {
+      --green-deep: #1e5a3a;
+      --green-soft: #2c7a4d;
+      --green-light: #e6f4ea;
+      --yellow-warm: #f4c542;
+      --yellow-soft: #fef1cf;
+      --sand: #f8f3e6;
+      --shadow-sm: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+      --shadow-md: 0 20px 25px -12px rgba(0, 0, 0, 0.08);
+    }
+
+    /* общие классы */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+      color: var(--green-deep);
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: var(--yellow-warm);
+      border-radius: 4px;
+    }
+
+    .section-sub {
+      font-size: 1.2rem;
+      color: #3a5e4c;
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--green-soft);
+      color: white;
+      padding: 12px 28px;
+      border-radius: 60px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .btn:hover {
+      background: var(--green-deep);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--green-soft);
+      color: var(--green-soft);
+    }
+
+    .btn-outline:hover {
+      background: var(--green-soft);
+      color: white;
+    }
+
+    /* HEADER / NAV */
+    header {
+      background: rgba(255, 253, 245, 0.95);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #e9e0cd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--green-deep);
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo span {
+      background: var(--yellow-warm);
+      padding: 4px 8px;
+      border-radius: 40px;
+      font-size: 1rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #2b5e42;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--yellow-warm);
+      border-bottom: 2px solid var(--yellow-warm);
+      padding-bottom: 4px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #eef6ea 0%, #fef5e2 100%);
+      border-radius: 0 0 48px 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--green-deep);
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: #2c5a44;
+      margin-bottom: 32px;
+    }
+
+    .hero-icon {
+      flex: 0.8;
+      text-align: center;
+      font-size: 10rem;
+      filter: drop-shadow(0 10px 12px rgba(0,0,0,0.1));
+    }
+
+    /* карточки привычек */
+    .habits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 32px;
+      margin-top: 24px;
+    }
+
+    .habit-card {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+      border: 1px solid #f0e9d8;
+      text-align: center;
+    }
+
+    .habit-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--yellow-warm);
+    }
+
+    .habit-icon {
+      font-size: 3rem;
+      margin-bottom: 16px;
+    }
+
+    .habit-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: var(--green-soft);
+    }
+
+    .habit-card p {
+      color: #3f5e4e;
+    }
+
+    /* пошаговый раздел */
+    .steps {
+      background: var(--green-light);
+      border-radius: 56px;
+      margin: 20px 0;
+    }
+
+    .steps-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 32px;
+      margin-top: 48px;
+    }
+
+    .step-item {
+      flex: 1;
+      min-width: 180px;
+      background: white;
+      padding: 28px 20px;
+      border-radius: 40px;
+      text-align: center;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+      border: 1px solid #e2e0d3;
+    }
+
+    .step-number {
+      width: 48px;
+      height: 48px;
+      background: var(--yellow-warm);
+      border-radius: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin: 0 auto 20px auto;
+      color: #2a5e3f;
+    }
+
+    /* факты (why) */
+    .facts-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      margin-top: 32px;
+    }
+
+    .fact {
+      background: white;
+      border-radius: 28px;
+      padding: 28px;
+      flex: 1;
+      min-width: 220px;
+      border-left: 8px solid var(--yellow-warm);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fact h4 {
+      font-size: 1.7rem;
+      color: var(--green-deep);
+      margin-bottom: 10px;
+    }
+
+    /* контакты + футер */
+    .contact-section {
+      background: #1e3a2f;
+      color: #f8f3e6;
+      border-radius: 48px 48px 0 0;
+    }
+
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .contact-info {
+      flex: 2;
+    }
+
+    .contact-info a {
+      color: var(--yellow-warm);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    .contact-list li {
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 28px;
+      margin-top: 24px;
+    }
+
+    .social-links a {
+      background: #3c6b55;
+      padding: 8px 16px;
+      border-radius: 60px;
+      color: white;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+
+    .social-links a:hover {
+      background: var(--yellow-warm);
+      color: #1e3a2f;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 0;
+      font-size: 0.85rem;
+      background: #1e3a2f;
+      border-top: 1px solid #3f6c56;
+      color: #cbdacf;
+    }
+
+    /* адаптивность */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+      }
+      .hero-content h1 {
+        font-size: 2.3rem;
+      }
+      .hero-icon {
+        font-size: 5rem;
+      }
+      .section-title {
+        font-size: 1.8rem;
+      }
+      .step-item {
+        min-width: 100%;
+      }
+      .habits-grid {
+        grid-template-columns: 1fr;
+      }
+      section {
+        padding: 50px 0;
+      }
+      .contact-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 20px;
+      }
+      .btn {
+        padding: 10px 20px;
+      }
+    }
+
+    /* декоративные элементы */
+    hr {
+      margin: 20px 0;
+      border: none;
+      height: 2px;
+      background: linear-gradient(to right, transparent, var(--yellow-warm), transparent);
+    }
+    .text-highlight {
+      color: var(--green-soft);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">
+      🌿 EcoHabits <span>планета</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#habits">Привычки</a></li>
+      <li><a href="#howto">Как начать</a></li>
+      <li><a href="#why">Почему</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- Hero секция -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Маленькие шаги,<br>большие перемены 🌍</h1>
+        <p>Начни заботиться о планете с простых экопривычек. Каждое "зелёное" действие делает мир чище, а тебя — осознаннее.</p>
+        <a href="#habits" class="btn">🌱 Изучить привычки →</a>
+      </div>
+      <div class="hero-icon">
+        🌎💚🌿
+      </div>
+    </div>
+  </div>
+
+  <!-- Раздел: Эко-привычки (карточки) -->
+  <section id="habits">
+    <div class="container">
+      <h2 class="section-title">🌱 Простые экопривычки</h2>
+      <p class="section-sub">6 идей для старта — откажись от пластика, экономь ресурсы и живи в гармонии с природой.</p>
+      <div class="habits-grid">
+        <div class="habit-card">
+          <div class="habit-icon">🛍️</div>
+          <h3>Эко-сумка всегда с собой</h3>
+          <p>Замени пакеты на многоразовую сумку. Один человек спасает до 500 пакетов в год.</p>
+        </div>
+        <div class="habit-card">
+          <div class="habit-icon">💧</div>
+          <h3>Береги воду</h3>
+          <p>Закрывай кран во время чистки зубов — экономишь до 12 литров воды в минуту.</p>
+        </div>
+        <div class="habit-card">
+          <div class="habit-icon">♻️</div>
+          <h3>Раздельный сбор</h3>
+          <p>Сортируй отходы: пластик, стекло, бумага. Это даёт мусору вторую жизнь.</p>
+        </div>
+        <div class="habit-card">
+          <div class="habit-icon">🔋</div>
+          <h3>Энергосбережение</h3>
+          <p>Выключай свет и технику из розетки. Используй LED-лампы — служат дольше.</p>
+        </div>
+        <div class="habit-card">
+          <div class="habit-icon">🚲</div>
+          <h3>Экотранспорт</h3>
+          <p>Ходи пешком, крути педали или пользуйся общественным транспортом. Меньше СО2.</p>
+        </div>
+        <div class="habit-card">
+          <div class="habit-icon">🥗</div>
+          <h3>Меньше пищевых отходов</h3>
+          <p>Планируй меню, храни еду правильно и компостируй остатки.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как начать сегодня (пошагово) -->
+  <div id="howto" class="steps">
+    <div class="container" style="padding: 60px 24px;">
+      <h2 class="section-title">✨ Как начать сегодня? </h2>
+      <p class="section-sub">Не надо перфекционизма — начни с одного действия. Постепенно привычки станут частью жизни.</p>
+      <div class="steps-container">
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <h3>Выбери 1 привычку</h3>
+          <p>Например, носи с собой бутылку для воды. Легко, полезно и экологично.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <h3>Замени одноразовое</h3>
+          <p>Металлическая трубочка, тканевая маска для покупок — маленькая замена даёт эффект.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <h3>Отслеживай прогресс</h3>
+          <p>Записывай челлендж: сколько раз ты выбрал эковариант. Похвали себя!</p>
+        </div>
+        <div class="step-item">
+          <div class="step-number">4</div>
+          <h3>Вдохновляй других</h3>
+          <p>Расскажи друзьям о своём опыте — вместе заботиться о планете веселее.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Почему это важно (факты) -->
+  <section id="why">
+    <div class="container">
+      <h2 class="section-title">🌿 Зачем менять привычки?</h2>
+      <p class="section-sub">Каждый наш выбор влияет на будущее планеты. Вот несколько вдохновляющих фактов:</p>
+      <div class="facts-grid">
+        <div class="fact">
+          <h4>8 млн тонн</h4>
+          <p>пластика попадает в океан каждый год. Многоразовая альтернатива сокращает загрязнение.</p>
+        </div>
+        <div class="fact">
+          <h4>−30%</h4>
+          <p>воды можно сэкономить, установив аэраторы на краны и устранив протечки.</p>
+        </div>
+        <div class="fact">
+          <h4>+40%</h4>
+          <p>увеличится шанс сохранить леса, если перейти на вторсырьё и цифровые носители.</p>
+        </div>
+        <div class="fact">
+          <h4>1 кг</h4>
+          <p>выбросов CO₂ предотвращает один день без автомобиля. Пешком или вело — дыши свободно.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты + дополнительная информация, без опросов и обратной связи -->
+  <div class="contact-section" id="contacts">
+    <div class="container contact-flex" style="padding: 60px 24px 40px;">
+      <div class="contact-info">
+        <h3 style="font-size: 1.8rem; color: #f4c542;">🌱 Будь на связи</h3>
+        <p style="margin: 16px 0 8px;">Задать вопрос, поделиться своей экопривычкой или просто написать — будем рады экодиалогу.</p>
+        <ul class="contact-list">
+          <li>📧 <a href="mailto:">Почта</a></li>
+          <li>📞 <a href="tel:+79966068142">+7 (996) 606-81-42</a> (Информационная линия)</li>
+          <li>📍 Онлайн-сообщество: делимся советами без спама</li>
+        </ul>
+        <!-- <div class="social-links">
+          <a href="#" target="_blank">Instagram</a>
+          <a href="#" target="_blank">Telegram</a>
+          <a href="#" target="_blank">VK</a>
+        </div> -->
+        <p style="font-size: 0.85rem; margin-top: 32px;">✉️ Мы не собираем персональные данные — только вдохновение и полезные привычки.</p>
+      </div>
+      <div style="flex:1; text-align: center; font-size: 5rem;">
+        🌻🐞🍃
+      </div>
+    </div>
+    <footer>
+      <div class="container">
+        <p>© 2026 Экологические привычки — забота о планете начинается с малого. <br> Все материалы носят ознакомительный характер. Присоединяйтесь к осознанной жизни 💚</p>
+      </div>
+    </footer>
+  </div>
+</main>
+
+<!-- ничего лишнего: нет форм, нет сбора данных, только контент -->
+</body>
+</html>
